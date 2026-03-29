@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>ArtoMoro99 – Kaca Film & Wrapping Profesional Bogor</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#c9a84c;
+  --gold-light:#e8c97a;
+  --gold-dim:rgba(201,168,76,0.15);
+  --dark:#080808;
+  --dark2:#111111;
+  --dark3:#1a1a1a;
+  --dark4:#222222;
+  --text:#f0ede6;
+  --muted:#8a8680;
+  --muted2:#5a5855;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--dark);color:var(--text);overflow-x:hidden}
+
+/* NAV */
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.1rem 3rem;border-bottom:1px solid rgba(201,168,76,0.15);position:sticky;top:0;background:rgba(8,8,8,0.97);z-index:999;backdrop-filter:blur(12px)}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--gold);letter-spacing:0.06em;text-decoration:none}
+.logo sup{font-size:0.65rem;font-weight:400;vertical-align:super;color:var(--gold-light);letter-spacing:0.15em}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color 0.25s;font-weight:400}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:0.45rem 1.2rem;font-family:'Outfit',sans-serif;font-size:0.72rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;transition:all 0.25s;text-decoration:none}
+.nav-cta:hover{background:var(--gold);color:#000}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:22px;height:1.5px;background:var(--gold);transition:all 0.3s}
+.mobile-menu{display:none;flex-direction:column;gap:0;background:var(--dark2);border-top:1px solid rgba(201,168,76,0.15)}
+.mobile-menu a{padding:1rem 2rem;font-size:0.8rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(255,255,255,0.04);display:block}
+.mobile-menu a:hover{color:var(--gold);background:rgba(201,168,76,0.05)}
+.mobile-menu.open{display:flex}
+
+/* HERO */
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:4rem 2rem;position:relative;overflow:hidden;background:var(--dark)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(201,168,76,0.07) 0%,transparent 70%);pointer-events:none}
+.hero-line{position:absolute;top:0;left:50%;transform:translateX(-50%);width:1px;height:100%;background:linear-gradient(to bottom,transparent,rgba(201,168,76,0.25) 30%,rgba(201,168,76,0.25) 70%,transparent)}
+.hero-content{position:relative;max-width:820px}
+.hero-badge{display:inline-block;border:1px solid rgba(201,168,76,0.4);color:var(--gold);font-size:0.68rem;letter-spacing:0.25em;text-transform:uppercase;padding:0.4rem 1.2rem;margin-bottom:2rem}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,7vw,5.5rem);font-weight:300;line-height:1.1;margin-bottom:1.5rem;color:var(--text)}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{font-size:1rem;color:var(--muted);line-height:1.8;max-width:520px;margin:0 auto 2.5rem;font-weight:300}
+.hero-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:var(--gold);color:#000;border:none;padding:0.85rem 2rem;font-family:'Outfit',sans-serif;font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-weight:600;text-decoration:none;display:inline-block;transition:all 0.25s}
+.btn-primary:hover{background:var(--gold-light)}
+.btn-outline{background:transparent;color:var(--text);border:1px solid rgba(240,237,230,0.3);padding:0.85rem 2rem;font-family:'Outfit',sans-serif;font-size:0.78rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;font-weight:400;text-decoration:none;display:inline-block;transition:all 0.25s}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.hero-stats{display:flex;gap:3rem;justify-content:center;margin-top:4rem;padding-top:3rem;border-top:1px solid rgba(240,237,230,0.08)}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:600;color:var(--gold);display:block}
+.stat-label{font-size:0.68rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-top:0.25rem;display:block}
+
+/* SECTION BASE */
+section{padding:5rem 3rem}
+.section-label{font-size:0.65rem;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:block}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3rem);font-weight:300;line-height:1.2;margin-bottom:1rem}
+.section-sub{font-size:0.9rem;color:var(--muted);line-height:1.8;max-width:540px}
+.divider{width:48px;height:1px;background:var(--gold);margin:1.5rem 0}
+.container{max-width:1100px;margin:0 auto}
+
+/* TENTANG */
+#tentang{background:var(--dark2)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-text .section-sub{max-width:100%}
+.about-features{display:flex;flex-direction:column;gap:1.2rem;margin-top:2rem}
+.feat-item{display:flex;gap:1rem;align-items:flex-start}
+.feat-icon{width:32px;height:32px;border:1px solid rgba(201,168,76,0.4);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.feat-icon svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.feat-text h4{font-size:0.82rem;font-weight:500;letter-spacing:0.05em;margin-bottom:0.25rem}
+.feat-text p{font-size:0.78rem;color:var(--muted);line-height:1.6}
+.about-card{background:var(--dark3);border:1px solid rgba(201,168,76,0.15);padding:2.5rem;position:relative}
+.about-card::before{content:'';position:absolute;top:-1px;left:2rem;width:60px;height:2px;background:var(--gold)}
+.about-card h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:400;margin-bottom:1rem;color:var(--gold)}
+.about-card p{font-size:0.85rem;color:var(--muted);line-height:1.9}
+.info-row{display:flex;gap:0.75rem;align-items:center;margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(240,237,230,0.06);font-size:0.8rem;color:var(--muted)}
+.info-row strong{color:var(--text)}
+
+/* PRODUK */
+#produk{background:var(--dark)}
+.prod-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:3.5rem;gap:2rem;flex-wrap:wrap}
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5px;background:rgba(201,168,76,0.1)}
+.prod-card{background:var(--dark2);padding:2rem 2rem 2.5rem;transition:background 0.3s;cursor:default;position:relative;overflow:hidden}
+.prod-card:hover{background:var(--dark3)}
+.prod-card::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--gold);transition:width 0.4s}
+.prod-card:hover::after{width:100%}
+.prod-num{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:300;color:rgba(201,168,76,0.12);line-height:1;margin-bottom:1rem}
+.prod-card h3{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:400;margin-bottom:0.75rem;color:var(--text)}
+.prod-card p{font-size:0.8rem;color:var(--muted);line-height:1.8;margin-bottom:1.2rem}
+.prod-tags{display:flex;flex-wrap:wrap;gap:0.5rem}
+.tag{font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;border:1px solid rgba(201,168,76,0.25);color:var(--gold);padding:0.3rem 0.65rem}
+.prod-price{margin-top:1.2rem;padding-top:1.2rem;border-top:1px solid rgba(240,237,230,0.06);font-size:0.78rem;color:var(--gold)}
+
+/* MEREK */
+#merek{background:var(--dark2)}
+.brand-wrap{display:flex;flex-wrap:wrap;gap:0;margin-top:2.5rem;border:1px solid rgba(201,168,76,0.12)}
+.brand-item{flex:1 1 160px;padding:1.8rem 1.5rem;border-right:1px solid rgba(201,168,76,0.1);border-bottom:1px solid rgba(201,168,76,0.1);text-align:center;transition:background 0.2s}
+.brand-item:hover{background:var(--dark3)}
+.brand-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;color:var(--gold);display:block;margin-bottom:0.4rem}
+.brand-desc{font-size:0.7rem;color:var(--muted);line-height:1.5}
+
+/* PROSES */
+#proses{background:var(--dark)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px;background:rgba(201,168,76,0.08);margin-top:3rem}
+.step{background:var(--dark2);padding:2rem 1.5rem;position:relative}
+.step-arrow{position:absolute;right:-1px;top:50%;transform:translateY(-50%);width:2px;height:40%;background:rgba(201,168,76,0.15);display:none}
+.step:not(:last-child) .step-arrow{display:block}
+.step-n{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;color:rgba(201,168,76,0.2);line-height:1}
+.step h4{font-size:0.85rem;font-weight:500;margin:0.75rem 0 0.5rem;letter-spacing:0.05em}
+.step p{font-size:0.75rem;color:var(--muted);line-height:1.6}
+
+/* KEUNGGULAN */
+#keunggulan{background:var(--dark2)}
+.ung-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:rgba(201,168,76,0.1);margin-top:3rem}
+.ung-item{background:var(--dark2);padding:2rem;border-top:2px solid transparent;transition:all 0.3s}
+.ung-item:hover{background:var(--dark3);border-top-color:var(--gold)}
+.ung-icon{width:44px;height:44px;border:1px solid rgba(201,168,76,0.3);display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem}
+.ung-icon svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.ung-item h4{font-size:0.9rem;font-weight:500;margin-bottom:0.5rem}
+.ung-item p{font-size:0.78rem;color:var(--muted);line-height:1.7}
+
+/* TESTIMONI */
+#testimoni{background:var(--dark)}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:3rem}
+.testi-card{background:var(--dark2);border:1px solid rgba(201,168,76,0.1);padding:1.8rem;position:relative}
+.testi-card::before{content:'\201C';font-family:'Cormorant Garamond',serif;font-size:4rem;color:rgba(201,168,76,0.2);position:absolute;top:0.5rem;left:1.2rem;line-height:1}
+.testi-text{font-size:0.85rem;color:var(--muted);line-height:1.8;margin-bottom:1.5rem;padding-top:1.5rem}
+.testi-author{display:flex;align-items:center;gap:0.75rem}
+.testi-avatar{width:36px;height:36px;border-radius:50%;background:var(--gold-dim);border:1px solid rgba(201,168,76,0.3);display:flex;align-items:center;justify-content:center;font-size:0.75rem;color:var(--gold);font-weight:600}
+.testi-name{font-size:0.8rem;font-weight:500}
+.testi-role{font-size:0.7rem;color:var(--muted)}
+.stars{color:var(--gold);font-size:0.75rem;letter-spacing:2px;margin-bottom:0.75rem}
+
+/* KONTAK */
+#kontak{background:var(--dark2)}
+.kontak-inner{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.kontak-info h2{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:300;margin-bottom:1rem}
+.kontak-info p{font-size:0.85rem;color:var(--muted);line-height:1.8;margin-bottom:2rem}
+.kontak-detail{display:flex;flex-direction:column;gap:1.2rem}
+.k-item{display:flex;gap:1rem;align-items:flex-start}
+.k-icon{width:38px;height:38px;border:1px solid rgba(201,168,76,0.25);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.k-icon svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.k-label{font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:0.2rem}
+.k-val{font-size:0.88rem;color:var(--text)}
+.wa-block{background:var(--dark3);border:1px solid rgba(201,168,76,0.2);padding:2.5rem;position:relative;overflow:hidden}
+.wa-block::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(201,168,76,0.06),transparent 60%)}
+.wa-block h3{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:400;margin-bottom:0.75rem}
+.wa-block p{font-size:0.82rem;color:var(--muted);line-height:1.8;margin-bottom:2rem}
+.wa-btn{display:flex;align-items:center;gap:0.75rem;background:#25D366;color:#000;border:none;padding:1rem 2rem;font-family:'Outfit',sans-serif;font-size:0.82rem;font-weight:600;letter-spacing:0.08em;text-decoration:none;transition:all 0.25s;width:fit-content}
+.wa-btn:hover{background:#1ebe5c;transform:translateX(4px)}
+.wa-btn svg{width:18px;height:18px;fill:#000}
+.jam-info{margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(240,237,230,0.06);font-size:0.78rem;color:var(--muted)}
+.jam-info strong{color:var(--gold)}
+
+/* FOOTER */
+footer{background:var(--dark);border-top:1px solid rgba(201,168,76,0.1);padding:2.5rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap}
+.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600;color:var(--gold)}
+.footer-copy{font-size:0.72rem;color:var(--muted2);text-align:center}
+.footer-tagline{font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted2);text-align:right}
+
+/* BANNER */
+.banner{background:var(--gold);color:#000;text-align:center;padding:0.75rem 2rem;font-size:0.75rem;letter-spacing:0.15em;text-transform:uppercase;font-weight:600}
+
+/* SCROLL REVEAL */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.7s ease,transform 0.7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:768px){
+  nav{padding:1rem 1.5rem}
+  .nav-links,.nav-cta.desktop{display:none}
+  .hamburger{display:flex}
+  section{padding:3.5rem 1.5rem}
+  .about-grid,.kontak-inner{grid-template-columns:1fr}
+  .hero h1{font-size:2.6rem}
+  .hero-stats{gap:1.5rem}
+  footer{flex-direction:column;gap:0.75rem;text-align:center;padding:2rem 1.5rem}
+  .footer-tagline{text-align:center}
+  .prod-header{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<div class="banner">Buka Setiap Hari 08.00 – 20.00 WIB &nbsp;·&nbsp; Griya Bukit Jaya, Gunung Putri, Bogor</div>
+
+<nav>
+  <a class="logo" href="#">ArtoMoro<sup>99</sup></a>
+  <ul class="nav-links">
+    <li><a href="#tentang">Tentang</a></li>
+    <li><a href="#produk">Produk & Jasa</a></li>
+    <li><a href="#merek">Merek</a></li>
+    <li><a href="#keunggulan">Keunggulan</a></li>
+    <li><a href="#kontak">Kontak</a></li>
+  </ul>
+  <button class="nav-cta desktop" onclick="window.open('https://wa.me/628131142006?text=Halo%20ArtoMoro99%2C%20saya%20ingin%20bertanya%20tentang%20produk%20dan%20jasa%20Anda.','_blank')">Hubungi Kami</button>
+  <button class="hamburger" onclick="document.getElementById('mobMenu').classList.toggle('open')" aria-label="menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobMenu">
+  <a href="#tentang" onclick="this.parentElement.classList.remove('open')">Tentang</a>
+  <a href="#produk" onclick="this.parentElement.classList.remove('open')">Produk & Jasa</a>
+  <a href="#merek" onclick="this.parentElement.classList.remove('open')">Merek</a>
+  <a href="#keunggulan" onclick="this.parentElement.classList.remove('open')">Keunggulan</a>
+  <a href="#kontak" onclick="this.parentElement.classList.remove('open')">Kontak</a>
+  <button onclick="window.open('https://wa.me/628131142006?text=Halo%20ArtoMoro99%2C%20saya%20ingin%20bertanya%20tentang%20produk%20dan%20jasa%20Anda.','_blank')" style="padding:1rem 2rem;font-size:0.8rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);background:none;border:none;border-bottom:1px solid rgba(255,255,255,0.04);display:block;width:100%;text-align:left;cursor:pointer;font-family:'Outfit',sans-serif;">Hubungi Kami →</button>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-line"></div>
+  <div class="hero-content reveal">
+    <span class="hero-badge">Berdiri Sejak 2008 · Bogor, Jawa Barat</span>
+    <h1>Kaca Film &<br/><em>Wrapping</em><br/>Berkelas</h1>
+    <p>Supplier dan jasa pemasangan kaca film serta wrapping profesional. Kualitas premium, harga kompetitif, hasil terjamin.</p>
+
+    <div class="hero-stats">
+      <div><span class="stat-num">16+</span><span class="stat-label">Tahun Berpengalaman</span></div>
+      <div><span class="stat-num">1000+</span><span class="stat-label">Pelanggan Puas</span></div>
+      <div><span class="stat-num">4</span><span class="stat-label">Merek Unggulan</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TENTANG -->
+<section id="tentang">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="section-label">Tentang Kami</span>
+        <h2 class="section-title">Spesialis Kaca Film &amp; Wrapping Terpercaya</h2>
+        <div class="divider"></div>
+        <p class="section-sub">ArtoMoro99 adalah perusahaan yang bergerak di bidang supplier dan jasa kaca film serta wrapping. Resmi beroperasi sejak 8 November 2008, kami melayani pelanggan dari seluruh Indonesia dengan standar kualitas dan profesionalisme tinggi.</p>
+        <div class="about-features">
+          <div class="feat-item">
+            <div class="feat-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="feat-text"><h4>Produk Bersertifikat</h4><p>Semua produk dari merek ternama dengan jaminan kualitas internasional.</p></div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="feat-text"><h4>Tim Profesional</h4><p>Teknisi terlatih dan berpengalaman dalam pemasangan kaca film dan wrapping.</p></div>
+          </div>
+          <div class="feat-item">
+            <div class="feat-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div class="feat-text"><h4>Garansi Jelas</h4><p>Setiap produk dan jasa pemasangan dilengkapi garansi resmi untuk ketenangan Anda.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="about-card reveal">
+        <h3>ArtoMoro99</h3>
+        <p>Kami hadir sebagai mitra terpercaya untuk kebutuhan kaca film mobil, rumah, kantor, serta wrapping kendaraan dengan desain custom. Dipimpin oleh ARYO dan tim ahli, kami berkomitmen memberikan hasil terbaik dengan bahan berkualitas tinggi.</p>
+        <div class="info-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Ruko Blok N5 No.6, Griya Bukit Jaya,<br/>Gunung Putri, Bogor, Jawa Barat</span>
+        </div>
+        <div class="info-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span><strong>Senin – Minggu</strong> · 08.00 – 20.00 WIB</span>
+        </div>
+        <div class="info-row">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.6 12.18 19.79 19.79 0 0 1 1.52 3.58 2 2 0 0 1 3.5 1.42h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.14a16 16 0 0 0 6.29 6.29l1.38-1.38a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span><strong>0813 114 2006</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUK & JASA -->
+<section id="produk">
+  <div class="container">
+    <div class="prod-header reveal">
+      <div>
+        <span class="section-label">Produk & Jasa</span>
+        <h2 class="section-title">Layanan Unggulan Kami</h2>
+      </div>
+      <button class="btn-outline" onclick="window.open('https://wa.me/628131142006?text=Halo%20ArtoMoro99%2C%20saya%20ingin%20tahu%20lebih%20lanjut%20tentang%20produk.','_blank')" style="cursor:pointer;">Tanya via WhatsApp →</button>
+    </div>
+    <div class="prod-grid">
+
+      <div class="prod-card reveal">
+        <div class="prod-num">01</div>
+        <h3>Kaca Film Premium</h3>
+        <p>Distributor resmi kaca film berkualitas tinggi dari merek internasional. Tersedia untuk mobil, rumah, kantor, dan bangunan komersial dengan jaminan perlindungan UV dan panas optimal.</p>
+        <div class="prod-tags">
+          <span class="tag">3M</span>
+          <span class="tag">Solax</span>
+          <span class="tag">Hammisam</span>
+          <span class="tag">Nano Keramix</span>
+        </div>
+        <div class="prod-price">Pengiriman ke seluruh Indonesia · Stok lengkap &amp; siap kirim</div>
+      </div>
+
+      <div class="prod-card reveal">
+        <div class="prod-num">02</div>
+        <h3>Jasa Pemasangan Profesional</h3>
+        <p>Pemasangan kaca film oleh tim berpengalaman untuk mobil, rumah, kantor, dan bangunan. Proses rapi, hasil optimal, dan dilengkapi garansi pemasangan yang jelas.</p>
+        <div class="prod-tags">
+          <span class="tag">Mobil</span>
+          <span class="tag">Rumah</span>
+          <span class="tag">Kantor</span>
+          <span class="tag">Bangunan</span>
+        </div>
+        <div class="prod-price">Konsultasi &amp; survei lokasi gratis</div>
+      </div>
+
+      <div class="prod-card reveal">
+        <div class="prod-num">03</div>
+        <h3>Bahan Vinil & PPF</h3>
+        <p>Vinil berkualitas tinggi dari Oracal, Nicai, Good Fix, Derex, dan Sunblas. Tersedia vinil glossy, matte, premium, transparan, karbon, tekstur, hingga PPF untuk perlindungan bodi kendaraan.</p>
+        <div class="prod-tags">
+          <span class="tag">Oracal</span>
+          <span class="tag">Nicai</span>
+          <span class="tag">Good Fix</span>
+          <span class="tag">Derex</span>
+          <span class="tag">Sunblas</span>
+          <span class="tag">PPF</span>
+        </div>
+        <div class="prod-price">Nikmati bertahan hingga 10+ tahun di outdoor</div>
+      </div>
+
+      <div class="prod-card reveal">
+        <div class="prod-num">04</div>
+        <h3>Cutting Sticker & Wrapping</h3>
+        <p>Ubah tampilan kendaraan Anda dengan cutting sticker dan wrapping custom. Lebih modern, lebih murah dari cat ulang, bebas berkreasi dengan ribuan warna dan motif. Proses full body wrapping mulai 7 jam.</p>
+        <div class="prod-tags">
+          <span class="tag">Full Body</span>
+          <span class="tag">Custom Design</span>
+          <span class="tag">Matte / Glossy</span>
+          <span class="tag">Karbon</span>
+        </div>
+        <div class="prod-price">Gratis konsultasi desain custom</div>
+      </div>
+
+      <div class="prod-card reveal">
+        <div class="prod-num">05</div>
+        <h3>Wrapping Mobil & Motor</h3>
+        <p>Lindungi cat asli kendaraan dari goresan, stone chip, dan sinar UV. Mudah dilepas kapan saja tanpa merusak cat original. Hasilkan tampilan mewah dengan harga yang jauh lebih terjangkau dari pengecatan ulang.</p>
+        <div class="prod-tags">
+          <span class="tag">Proteksi Cat</span>
+          <span class="tag">Anti-UV</span>
+          <span class="tag">Mudah Dilepas</span>
+          <span class="tag">Harga Hemat</span>
+        </div>
+        <div class="prod-price">Gratis konsultasi desain custom</div>
+      </div>
+
+      <div class="prod-card reveal">
+        <div class="prod-num">06</div>
+        <h3>Konsultasi & Custom Order</h3>
+        <p>Tidak yakin produk mana yang tepat? Tim kami siap membantu konsultasi sesuai kebutuhan dan anggaran Anda. Kami juga melayani order custom untuk desain eksklusif yang sesuai selera.</p>
+        <div class="prod-tags">
+          <span class="tag">Konsultasi Gratis</span>
+          <span class="tag">Custom Desain</span>
+          <span class="tag">Survey Lokasi</span>
+        </div>
+        <div class="prod-price">Hubungi kami via WhatsApp sekarang</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MEREK -->
+<section id="merek">
+  <div class="container">
+    <span class="section-label reveal">Merek Pilihan</span>
+    <h2 class="section-title reveal">Produk dari Brand Terpercaya</h2>
+    <div class="brand-wrap reveal">
+      <div class="brand-item">
+        <span class="brand-name">3M</span>
+        <span class="brand-desc">Kaca film premium dengan kualitas & ketahanan internasional terbukti</span>
+      </div>
+      <div class="brand-item">
+        <span class="brand-name">Solax</span>
+        <span class="brand-desc">Perlindungan UV & panas optimal untuk kenyamanan berkendara</span>
+      </div>
+      <div class="brand-item">
+        <span class="brand-name">Hammisam</span>
+        <span class="brand-desc">Desain stylish dan fungsional untuk tampilan elegan</span>
+      </div>
+      <div class="brand-item">
+        <span class="brand-name">Nano Keramix</span>
+        <span class="brand-desc">Teknologi nano terdepan untuk perlindungan maksimal</span>
+      </div>
+      <div class="brand-item">
+        <span class="brand-name">Oracal</span>
+        <span class="brand-desc">Vinil premium untuk dekorasi & promosi, tahan lama & fleksibel</span>
+      </div>
+      <div class="brand-item">
+        <span class="brand-name">Nicai</span>
+        <span class="brand-desc">Wrapping mobil/motor tahan 10+ tahun di kondisi outdoor</span>
+      </div>
+      <div class="brand-item">
+        <span class="brand-name">Derex</span>
+        <span class="brand-desc">Perekat kuat, warna tajam, pelindung bodi dari segala cuaca</span>
+      </div>
+      <div class="brand-item">
+        <span class="brand-name">Sunblas</span>
+        <span class="brand-desc">Pelapis kaca untuk rumah sakit, klinik & partisi ruangan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROSES -->
+<section id="proses">
+  <div class="container">
+    <span class="section-label reveal">Cara Kerja</span>
+    <h2 class="section-title reveal">Proses Mudah & Profesional</h2>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-n">01</div>
+        <h4>Konsultasi</h4>
+        <p>Ceritakan kebutuhan Anda kepada tim kami. Kami siap membantu memilih produk terbaik sesuai anggaran.</p>
+        <div class="step-arrow"></div>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">02</div>
+        <h4>Pemilihan Produk</h4>
+        <p>Pilih merek, warna, dan jenis bahan sesuai keinginan dan fungsi yang dibutuhkan.</p>
+        <div class="step-arrow"></div>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">03</div>
+        <h4>Pemasangan</h4>
+        <p>Tim teknisi profesional melakukan pemasangan dengan teliti menggunakan peralatan standar industri.</p>
+        <div class="step-arrow"></div>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">04</div>
+        <h4>Quality Check</h4>
+        <p>Pembersihan dan pengecekan menyeluruh untuk memastikan hasil pemasangan sempurna.</p>
+        <div class="step-arrow"></div>
+      </div>
+      <div class="step reveal">
+        <div class="step-n">05</div>
+        <h4>Garansi & Selesai</h4>
+        <p>Terima garansi produk dan jasa. Kendaraan atau bangunan Anda siap tampil lebih keren!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section id="keunggulan">
+  <div class="container">
+    <span class="section-label reveal">Mengapa Kami</span>
+    <h2 class="section-title reveal">Keunggulan ArtoMoro99</h2>
+    <div class="ung-grid">
+      <div class="ung-item reveal">
+        <div class="ung-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <h4>Kualitas Produk Terjamin</h4>
+        <p>Hanya menggunakan produk dari merek-merek ternama yang telah terbukti kualitasnya di pasar internasional.</p>
+      </div>
+      <div class="ung-item reveal">
+        <div class="ung-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h4>Harga Kompetitif</h4>
+        <p>Penawaran harga terbaik tanpa mengorbankan kualitas. Lebih hemat dibanding cat ulang dengan hasil setara.</p>
+      </div>
+      <div class="ung-item reveal">
+        <div class="ung-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h4>Tim Profesional</h4>
+        <p>Teknisi berpengalaman dan terlatih yang memahami standar terbaik dalam pemasangan kaca film dan wrapping.</p>
+      </div>
+      <div class="ung-item reveal">
+        <div class="ung-icon"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <h4>Pengiriman Seluruh Indonesia</h4>
+        <p>Stok lengkap dan siap kirim ke seluruh wilayah Indonesia dengan cepat dan aman.</p>
+      </div>
+      <div class="ung-item reveal">
+        <div class="ung-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <h4>Garansi Produk & Jasa</h4>
+        <p>Setiap produk dan layanan pemasangan dilindungi garansi resmi untuk kepuasan dan ketenangan pelanggan.</p>
+      </div>
+      <div class="ung-item reveal">
+        <div class="ung-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h4>Layanan Ramah & Responsif</h4>
+        <p>Siap menjawab pertanyaan dan konsultasi kapan saja melalui WhatsApp dengan respon cepat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section id="testimoni">
+  <div class="container">
+    <span class="section-label reveal">Testimoni</span>
+    <h2 class="section-title reveal">Kata Pelanggan Kami</h2>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">Pemasangan kaca film rumah saya sangat rapi dan cepat. Tim ArtoMoro99 sangat profesional dan hasilnya memuaskan. Panas berkurang drastis!</p>
+        <div class="testi-author">
+          <div class="testi-avatar">RS</div>
+          <div><div class="testi-name">Rizki S.</div><div class="testi-role">Pemasangan Kaca Film Rumah</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">Wrapping mobil saya pakai vinil Nicai dari ArtoMoro99. Hasilnya luar biasa! Warna tajam, rapi, dan mobilnya jadi beda. Harga juga sangat masuk akal.</p>
+        <div class="testi-author">
+          <div class="testi-avatar">DA</div>
+          <div><div class="testi-name">Dika A.</div><div class="testi-role">Car Wrapping Full Body</div></div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">Sudah jadi pelanggan sejak lama. Produk 3M yang saya beli selalu original dan bergaransi. Pengiriman cepat dan packaging aman. Sangat recommended!</p>
+        <div class="testi-author">
+          <div class="testi-avatar">BW</div>
+          <div><div class="testi-name">Budi W.</div><div class="testi-role">Distributor Kaca Film 3M</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak">
+  <div class="container">
+    <div class="kontak-inner">
+      <div class="kontak-info reveal">
+        <span class="section-label">Hubungi Kami</span>
+        <h2>Siap Melayani<br/>Kebutuhan Anda</h2>
+        <div class="divider"></div>
+        <p>Konsultasikan kebutuhan kaca film dan wrapping Anda bersama tim ahli ArtoMoro99. Gratis konsultasi, tanpa biaya tambahan.</p>
+        <div class="kontak-detail">
+          <div class="k-item">
+            <div class="k-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.6 12.18 19.79 19.79 0 0 1 1.52 3.58 2 2 0 0 1 3.5 1.42h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.14a16 16 0 0 0 6.29 6.29l1.38-1.38a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div><div class="k-label">WhatsApp / Telepon</div><div class="k-val">0813 114 2006</div></div>
+          </div>
+          <div class="k-item">
+            <div class="k-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="k-label">Alamat</div><div class="k-val">Ruko Blok N5 No.6, Griya Bukit Jaya, Gunung Putri, Bogor, Jawa Barat</div></div>
+          </div>
+          <div class="k-item">
+            <div class="k-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><div class="k-label">Jam Operasional</div><div class="k-val">Setiap Hari · 08.00 – 20.00 WIB</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="wa-block reveal">
+        <h3>Pesan via WhatsApp</h3>
+        <p>Dapatkan respon cepat dari tim kami. Konsultasikan kebutuhan kaca film, wrapping, atau order produk langsung melalui WhatsApp.</p>
+        <button class="wa-btn" onclick="window.open('https://wa.me/628131142006?text=Halo%20ArtoMoro99%2C%20saya%20ingin%20konsultasi%20tentang%20kaca%20film%20%2F%20wrapping.','_blank')" style="cursor:pointer;border:none;">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:18px;height:18px;fill:#000;flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Chat WhatsApp Sekarang
+        </button>
+        <div class="jam-info">
+          Kami aktif setiap hari<br/>
+          <strong>08.00 – 20.00 WIB</strong> · Respon dalam hitungan menit
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">ArtoMoro99</div>
+  <div class="footer-copy">© 2024 ArtoMoro99. Semua hak dilindungi.<br/>Kaca Film & Wrapping Profesional, Bogor.</div>
+  <div class="footer-tagline">Berdiri Sejak 2008<br/>Melayani Seluruh Indonesia</div>
+</footer>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 60);
+    }
+  });
+}, { threshold: 0.1 });
+reveals.forEach(r => observer.observe(r));
+</script>
+</body>
+</html>
